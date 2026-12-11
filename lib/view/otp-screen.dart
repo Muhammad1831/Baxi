@@ -49,7 +49,7 @@ class OtpScreen extends StatelessWidget {
             height: 8,
           ),
           // sent code to
-          Text('کد ارسال شد به  09016981979',
+          Text('کد ارسال شد به  09120000000',
               style: GoogleFonts.poppins(
                   fontSize: 14, fontWeight: FontWeight.normal)),
           const SizedBox(
